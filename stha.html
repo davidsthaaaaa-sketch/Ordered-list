@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show Image Popup</title>
+    <style>
+        .popup {
+            display: none;
+            position: absolute;
+            width: 33vw;
+            background-color: white;
+            border: 2px solid #000;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        .popup img {
+            width: 100%;
+            height: auto;
+        }
+        .popup-close {
+            margin-top: 10px;
+            text-align: center;
+            cursor: pointer;
+            color: red;
+        }
+    </style>
+    <script>
+        function showPopup(event, popupId) {
+            // Hide all popups
+            const allPopups = document.querySelectorAll(".popup");
+            allPopups.forEach(popup => popup.style.display = "none");
+
+            // Show the selected popup
+            const popup = document.getElementById(popupId);
+            popup.style.top = (event.clientY + window.scrollY + 10) + "px";
+            popup.style.left = (event.clientX + window.scrollX + 10) + "px";
+            popup.style.display = "block";
+        }
+
+        function hidePopup(popupId) {
+            document.getElementById(popupId).style.display = "none";
+        }
+    </script>
+</head>
+<body>
+    <h3>Ordered List</h3>
+    <ol>
+        <li onclick="showPopup(event, 'applePopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Apple</li>
+        <li onclick="showPopup(event, 'bananaPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Banana</li>
+	<li onclick="showPopup(event, 'orangePopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Orange</li>
+	<li onclick="showPopup(event, 'mangoPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Mango</li>
+	<li onclick="showPopup(event, 'litchiPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Litchi</li>
+    </ol>
+
+    <div id="applePopup" class="popup">
+        <img src="Image/download01.jpg" alt="Apple">
+        <div class="popup-close" onclick="hidePopup('applePopup')">Close</div>
+    </div>
+
+    <div id="bananaPopup" class="popup">
+        <img src="Image/download02.jpg" alt="Banana">
+        <div class="popup-close" onclick="hidePopup('bananaPopup')">Close</div>
+    </div>
+
+    <div id="orangePopup" class="popup">
+        <img src="Image/download05.jpg" alt="Orange">
+        <div class="popup-close" onclick="hidePopup('orangePopup')">Close</div>
+    </div>
+
+    <div id="mangoPopup" class="popup">
+        <img src="Image/download03.jpg" alt="Mango">
+        <div class="popup-close" onclick="hidePopup('mangoPopup')">Close</div>
+    </div>
+
+    <div id="litchiPopup" class="popup">
+        <img src="Image/download04.jpg" alt="Litchi">
+        <div class="popup-close" onclick="hidePopup('litchiPopup')">Close</div>
+    </div>
+
+    <h3>Ordered List using TYPE ="a" </H3>
+<OL TYPE="a"></h3>
+        <li onclick="showPopup(event, 'mo:moPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">MO:MO</li>
+        <li onclick="showPopup(event, 'pizzaPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Pizza</li>
+	<li onclick="showPopup(event, 'chowminPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Chowmin</li>
+	<li onclick="showPopup(event, 'burgerPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Burger</li>
+	<li onclick="showPopup(event, 'sandwichPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Sandwich</li>
+    </ol>
+
+    <div id="mo:moPopup" class="popup">
+        <img src="Image/download06.jpg" alt="MO:MO">
+        <div class="popup-close" onclick="hidePopup('mo:moPopup')">Close</div>
+    </div>
+
+    <div id="pizzaPopup" class="popup">
+        <img src="Image/download07.jpg" alt="Pizza">
+        <div class="popup-close" onclick="hidePopup('pizzaPopup')">Close</div>
+    </div>
+
+    <div id="chowminPopup" class="popup">
+        <img src="Image/download08.jpg" alt="Chowmin">
+        <div class="popup-close" onclick="hidePopup('chowminPopup')">Close</div>
+    </div>
+
+    <div id="burgerPopup" class="popup">
+        <img src="Image/download09.jpg" alt="Burger">
+        <div class="popup-close" onclick="hidePopup('burgerPopup')">Close</div>
+    </div>
+
+    <div id="sandwichPopup" class="popup">
+        <img src="Image/download10.jpg" alt="Sandwich">
+        <div class="popup-close" onclick="hidePopup('sandwichPopup')">Close</div>
+    </div>
+
+   <h3>Ordered List using TYPE ="a" </H3>
+<OL TYPE="i"></h3>
+        <li onclick="showPopup(event, 'tigerPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Tiger</li>
+        <li onclick="showPopup(event, 'lionPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Lion</li>
+	<li onclick="showPopup(event, 'monkeyPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Monkey</li>
+	<li onclick="showPopup(event, 'bearPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Bear</li>
+	<li onclick="showPopup(event, 'dogPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Dog</li>
+    </ol>
+
+    <div id="tigerPopup" class="popup">
+        <img src="Image/download.jpg" alt="Tiger">
+        <div class="popup-close" onclick="hidePopup('tigerPopup')">Close</div>
+    </div>
+
+    <div id="lionPopup" class="popup">
+        <img src="Image/download11.jpg" alt="Lion">
+        <div class="popup-close" onclick="hidePopup('lionPopup')">Close</div>
+    </div>
+
+    <div id="monkeyPopup" class="popup">
+        <img src="Image/download12.jpg" alt="Monkey">
+        <div class="popup-close" onclick="hidePopup('monkeyPopup')">Close</div>
+    </div>
+
+    <div id="bearPopup" class="popup">
+        <img src="Image/download13.jpg" alt="Bear">
+        <div class="popup-close" onclick="hidePopup('bearPopup')">Close</div>
+    </div>
+
+    <div id="dogPopup" class="popup">
+        <img src="Image/download14.jpg" alt="Dog">
+        <div class="popup-close" onclick="hidePopup('dogPopup')">Close</div>
+    </div>
+
+   <h3>Unorderd list </H3>
+    <ul>
+        <li onclick="showPopup(event, 'parrotPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Parrot</li>
+        <li onclick="showPopup(event, 'dovePopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Dove</li>
+	<li onclick="showPopup(event, 'crowPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Crow</li>
+	<li onclick="showPopup(event, 'peacockPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Peacock</li>
+    </ul>
+
+    <div id="parrotPopup" class="popup">
+        <img src="Image/download15.jpg" alt="Parrot">
+        <div class="popup-close" onclick="hidePopup('parrotPopup')">Close</div>
+    </div>
+
+    <div id="dovePopup" class="popup">
+        <img src="Image/download16.jpg" alt="Dove">
+        <div class="popup-close" onclick="hidePopup('dovePopup')">Close</div>
+    </div>
+
+    <div id="crowPopup" class="popup">
+        <img src="Image/download17.jpg" alt="Crow">
+        <div class="popup-close" onclick="hidePopup('crowPopup')">Close</div>
+    </div>
+
+    <div id="peacockPopup" class="popup">
+        <img src="Image/download18.jpg" alt="Peacock">
+        <div class="popup-close" onclick="hidePopup('peacockPopup')">Close</div>
+    </div>
+
+<H3> Unordered list using TYPE ="SQUARE"</H3>
+<UL TYPE="SQUARE">
+        <li onclick="showPopup(event, 'rosePopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Rose</li>
+        <li onclick="showPopup(event, 'lilyPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Lily</li>
+	<li onclick="showPopup(event, 'marigoldPopup')" style="cursor:pointer; color:blue; text-decoration:underline;">Marigold</li>
+    </ul>
+
+    <div id="rosePopup" class="popup">
+        <img src="Image/download19.jpg" alt="Rose">
+        <div class="popup-close" onclick="hidePopup('rosePopup')">Close</div>
+    </div>
+
+    <div id="lilyPopup" class="popup">
+        <img src="Image/download20.jpg" alt="Lily">
+        <div class="popup-close" onclick="hidePopup('lilyPopup')">Close</div>
+    </div>
+
+    <div id="marigoldPopup" class="popup">
+        <img src="Image/download21.jpg" alt="Marigold">
+        <div class="popup-close" onclick="hidePopup('marigoldPopup')">Close</div>
+    </div>
+
+</body>
+</html>
